@@ -1,0 +1,7 @@
+file = open("student","w")
+
+file.write("Hello, Welcome to Python!")
+
+file.close()
+
+print("Data written successfully.")
